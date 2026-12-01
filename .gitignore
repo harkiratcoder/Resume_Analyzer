@@ -1,0 +1,25 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.streamlit/secrets.toml
+
+# Local uploads, generated reports, and temporary files
+uploads/
+reports/
+*.pdf
+!tests/fixtures/*.pdf
+*.log
+.DS_Store
+Thumbs.db
